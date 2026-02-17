@@ -1,0 +1,13 @@
+{
+  "name": "signaling-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/signaling-server.js",
+  "scripts": {
+    "start": "node src/signaling-server.js",
+    "dev": "NODE_ENV=development node src/signaling-server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.5"
+  }
+}
